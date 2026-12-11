@@ -32,4 +32,4 @@ My biggest challenge was getting the fire point to change direction with the pla
 If I continue working on the project, I would like to add enemies that can shoot at the player. I would also like to create more levels so players have additional areas to explore and more challenges to complete.
 
 ## Playthrough Video
-[Insert YouTube, Google Drive, or Vimeo link here.]
+(https://vimeo.com/1254411544?share=copy&fl=sv&fe=ci)
